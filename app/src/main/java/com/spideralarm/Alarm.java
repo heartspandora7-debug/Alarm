@@ -1,4 +1,5 @@
 package com.spideralarm;
+import android.os.Build;
 import android.app.*; import android.content.*; import java.util.*;
 public class Alarm extends BroadcastReceiver {
  static PendingIntent pi(Context c){return PendingIntent.getBroadcast(c,0,new Intent(c,Alarm.class),PendingIntent.FLAG_UPDATE_CURRENT|PendingIntent.FLAG_IMMUTABLE);}
